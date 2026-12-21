@@ -1,0 +1,11 @@
+ticket_id,ticket,correct_category,correct_priority
+1,"I cannot log in even after resetting my password.",Account,Medium
+2,"My credit card was charged twice for the same subscription.",Billing,Medium
+3,"The application crashes every time I open the dashboard.",Technical,High
+4,"I want to know how to update my profile picture.",Account,Low
+5,"Your website is completely down and no customers can access it.",Technical,High
+6,"I was charged for a subscription after cancelling it.",Billing,Medium
+7,"I think someone has accessed my account without permission.",Account,High
+8,"Can you explain the features included in the basic plan?",General,Low
+9,"The payment page shows an error and I cannot complete an urgent payment.",Billing,High
+10,"How can I contact your support team during weekends?",General,Low
